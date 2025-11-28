@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+/* 
+  การตั้งค่า Custom Animation ใน v4 ทำใน CSS ได้เลย! 
+  ไม่ต้องมี tailwind.config.js
+*/
+@theme {
+  --animate-blob: blob 7s infinite;
+  --animate-spin-slow: spin 3s linear infinite;
+
+  @keyframes blob {
+    0% {
+      transform: translate(0px, 0px) scale(1);
+    }
+    33% {
+      transform: translate(30px, -50px) scale(1.1);
+    }
+    66% {
+      transform: translate(-20px, 20px) scale(0.9);
+    }
+    100% {
+      transform: translate(0px, 0px) scale(1);
+    }
+  }
+}
+
+/* Global Styles */
+body {
+  background-color: #09090b; /* zinc-950 */
+  color: white;
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+}
